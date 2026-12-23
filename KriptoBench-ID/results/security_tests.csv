@@ -1,0 +1,9 @@
+Algorithm,Scenario,Status,Actual_Result
+AES-256-GCM,Normal Functionality,PASS,Decrypted output matches original plaintext.
+AES-256-GCM,Wrong Key Rejection,PASS,Rejected with InvalidTag exception.
+AES-256-GCM,Ciphertext/Tag Tampering,PASS,Tampering detected (InvalidTag).
+AES-256-GCM,AAD / Context Tampering,PASS,AAD mismatch detected (InvalidTag).
+ChaCha20-Poly1305,Normal Functionality,PASS,Decrypted output matches original plaintext.
+ChaCha20-Poly1305,Wrong Key Rejection,PASS,Rejected with InvalidTag exception.
+ChaCha20-Poly1305,Ciphertext/Tag Tampering,PASS,Tampering detected (InvalidTag).
+ChaCha20-Poly1305,AAD / Context Tampering,PASS,AAD mismatch detected (InvalidTag).
